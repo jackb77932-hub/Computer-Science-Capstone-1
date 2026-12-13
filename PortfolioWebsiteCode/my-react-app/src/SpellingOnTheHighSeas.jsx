@@ -11,8 +11,8 @@ function SpellingOnTheHighSeas() {
             <h1>Mountain Paths</h1>
             <table>
                 <tr>
-                    <th><img src="/SpellingOnTheHighSeas1.jpeg" alt="Spelling On The High Seas Demo Picture" style={{width: 'auto', height: '300px'}}/></th>
-                    <th><img src="/SpellingOnTheHighSeas2.jpeg" alt="Spelling On The High Seas Demo Picture" style={{width: 'auto', height: '300px'}}/></th>
+                    <th><img src="./SpellingOnTheHighSeas1.jpeg" alt="Spelling On The High Seas Demo Picture" style={{width: 'auto', height: '300px'}}/></th>
+                    <th><img src="./SpellingOnTheHighSeas2.jpeg" alt="Spelling On The High Seas Demo Picture" style={{width: 'auto', height: '300px'}}/></th>
                 </tr>
             </table>
             <p>
