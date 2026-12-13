@@ -9,27 +9,37 @@ function Navbar() {
 
   return (
     <div>
-      <table>
-        <tbody>
-          <tr>
-            <th>
-              <button className="navButton" onClick={() => navigate('/')}>
-                Home
-              </button>
-            </th>
-            <th>
-              <button className="navButton" onClick={() => navigate('/MountainPaths')}>
-                Mountain Paths
-              </button>
-            </th>
-            <th>
-              <button className="navButton" onClick={() => navigate('/SpellingOnTheHighSeas')}>
-                Spelling on the High Seas
-              </button>
-            </th>
-          </tr>
-        </tbody>
-      </table>
+      	<table>
+        	<tr>
+          		<th>
+            		<a href="https://github.com/jackb77932-hub">GitHub</a>
+          		</th>
+				<th>
+            		<a href="www.linkedin.com/in/jack-brinkman1">LinkedIn</a>
+          		</th>
+        	</tr>
+    	</table>
+      	<table>
+        	<tbody>
+          		<tr>
+            		<th>
+              			<button className="navButton" onClick={() => navigate('/')}>
+                			Home
+              			</button>
+            		</th>
+            		<th>
+              			<button className="navButton" onClick={() => navigate('/MountainPaths')}>
+                			Mountain Paths
+              			</button>
+            		</th>
+            		<th>
+              			<button className="navButton" onClick={() => navigate('/SpellingOnTheHighSeas')}>
+                			Spelling on the High Seas
+              			</button>
+            		</th>
+          		</tr>
+        	</tbody>
+      	</table>
     </div>
   );
 }
