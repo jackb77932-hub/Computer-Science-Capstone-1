@@ -11,7 +11,7 @@ function MountainPaths() {
             <h1>Mountain Paths</h1>
             <table>
                 <tr>
-                    <th><img src="${import.meta.env.BASE_URL}AStarAndGreedy.png" alt="A* vs Greedy on Utah Map" style={{width: '500px', height: 'auto'}}/></th>
+                    <th><img src={`${import.meta.env.BASE_URL}AStarAndGreedy.png`} alt="A* vs Greedy on Utah Map" style={{width: '500px', height: 'auto'}}/></th>
                     <th><p>This project served as the final project for CMPT 306 (Algorithms) at Westminster University. 
                         For this assignment we had to find our own dataset, implement the Greedy algorithm (shown in Red)
                          to find the path on a mountain range that had the least elevation gain, and then visualize the 
