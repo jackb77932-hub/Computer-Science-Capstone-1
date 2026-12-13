@@ -15,7 +15,7 @@ function Navbar() {
             		<a href="https://github.com/jackb77932-hub">GitHub</a>
           		</th>
 				<th>
-            		<a href="www.linkedin.com/in/jack-brinkman1">LinkedIn</a>
+            		<a href="https://www.linkedin.com/in/jack-brinkman1">LinkedIn</a>
           		</th>
         	</tr>
     	</table>
