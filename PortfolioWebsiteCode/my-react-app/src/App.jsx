@@ -18,7 +18,10 @@ function Navbar() {
   					style={{ display: 'inline-block', padding: '10px 20px' }}>GitHub</a>
           		</th>
 				<th>
-            		<a href="https://www.linkedin.com/in/jack-brinkman1">LinkedIn</a>
+            		<a href="https://www.linkedin.com/in/jack-brinkman1"
+					target="_blank" 
+  					rel="noreferrer"
+  					style={{ display: 'inline-block', padding: '10px 20px' }}>LinkedIn</a>
           		</th>
         	</tr>
     	</table>
