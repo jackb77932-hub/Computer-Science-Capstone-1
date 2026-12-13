@@ -55,6 +55,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/MountainPaths" element={<MountainPaths />} />
         <Route path="/SpellingOnTheHighSeas" element={<SpellingOnTheHighSeas />} />
+		<Route path="*" element={<Home />} />
       </Routes>
     </HashRouter>
   );
