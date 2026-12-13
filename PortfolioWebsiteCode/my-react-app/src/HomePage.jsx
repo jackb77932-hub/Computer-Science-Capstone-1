@@ -11,7 +11,7 @@ function Home() {
             <h1>Portfolio</h1>
             <table>
                 <tr>
-                    <th><img src="${import.meta.env.BASE_URL}JackBrinkman.png" alt="Jack Brinkman Picture" style={{height: '200px', width: 'auto'}}/></th>
+                    <th><img src={`${import.meta.env.BASE_URL}JackBrinkman.png`} alt="Jack Brinkman Picture" style={{height: '200px', width: 'auto'}}/></th>
                     <th><p>My name is Jack Brinkman, and I am graduating from Westminster University Spring of 2027 completing 
                     a double major in Computer Science and Business Analytics. My unique degree path has allowed me to build 
                     a strong technical foundation for approaching problems, as well as a foundation for picking which problems 
@@ -21,7 +21,7 @@ function Home() {
                     particularly proud of.</p></th>
                 </tr>
             </table>
-            <img src="${import.meta.env.BASE_URL}JackBrinkmanResume.png" alt="Jack Brinkman's Resume" style={{width: '1000px', height: 'auto'}}/>
+            <img src = {`${import.meta.env.BASE_URL}JackBrinkmanResume.png`} alt="Jack Brinkman's Resume" style={{width: '1000px', height: 'auto'}}/>
             </div>
         </section>
     </>
