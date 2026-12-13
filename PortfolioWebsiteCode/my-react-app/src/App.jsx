@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, useNavigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, useNavigate } from 'react-router-dom';
 import Home from './HomePage';
 import MountainPaths from './MountainPaths';
 import SpellingOnTheHighSeas from './SpellingOnTheHighSeas';
@@ -12,7 +12,10 @@ function Navbar() {
       	<table>
         	<tr>
           		<th>
-            		<a href="https://github.com/jackb77932-hub">GitHub</a>
+            		<a href="https://github.com/jackb77932-hub" 
+					target="_blank" 
+  					rel="noreferrer"
+  					style={{ display: 'inline-block', padding: '10px 20px' }}>GitHub</a>
           		</th>
 				<th>
             		<a href="https://www.linkedin.com/in/jack-brinkman1">LinkedIn</a>
@@ -46,14 +49,14 @@ function Navbar() {
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/MountainPaths" element={<MountainPaths />} />
         <Route path="/SpellingOnTheHighSeas" element={<SpellingOnTheHighSeas />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
