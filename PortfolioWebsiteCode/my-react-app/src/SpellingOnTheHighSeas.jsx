@@ -8,7 +8,7 @@ function SpellingOnTheHighSeas() {
     <>
         <section>
             <div>
-            <h1>Mountain Paths</h1>
+            <h1>Spelling on the High Seas</h1>
             <table>
                 <tr>
                     <th><img src={`${import.meta.env.BASE_URL}SpellingOnTheHighSeas1.jpeg`} alt="Spelling On The High Seas Demo Picture" style={{width: 'auto', height: '300px'}}/></th>
